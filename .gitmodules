@@ -1,0 +1,3 @@
+[submodule "upstream/icl-dynamics"]
+	path = upstream/icl-dynamics
+	url = https://github.com/aadityasingh/icl-dynamics.git

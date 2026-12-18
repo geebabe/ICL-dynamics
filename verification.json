@@ -1,0 +1,195 @@
+{
+  "submodule": {
+    "path": "upstream/icl-dynamics",
+    "head_sha": "85b895c720844e795734b9391b32d2619065f9a1",
+    "pinned_sha": "85b895c720844e795734b9391b32d2619065f9a1",
+    "clean": true
+  },
+  "remote_heads": {
+    "icl-dynamics": {
+      "url": "https://github.com/aadityasingh/icl-dynamics.git",
+      "pinned_sha": "85b895c720844e795734b9391b32d2619065f9a1",
+      "remote_head_sha": "85b895c720844e795734b9391b32d2619065f9a1",
+      "matches_pin": true,
+      "status": "ok"
+    },
+    "grokking-at-the-edge-of-numerical-stability": {
+      "url": "https://github.com/LucasPrietoAl/grokking-at-the-edge-of-numerical-stability.git",
+      "pinned_sha": "720d2444df12b851d6cb417ab08cf125c822b2ae",
+      "remote_head_sha": "720d2444df12b851d6cb417ab08cf125c822b2ae",
+      "matches_pin": true,
+      "status": "ok"
+    },
+    "emergent_in_context_learning": {
+      "url": "https://github.com/google-deepmind/emergent_in_context_learning.git",
+      "pinned_sha": "eba75a4208b8927cc1e981384a2cc7e014677095",
+      "remote_head_sha": "eba75a4208b8927cc1e981384a2cc7e014677095",
+      "matches_pin": true,
+      "status": "ok"
+    }
+  },
+  "license_files_in_submodule": [],
+  "architecture": {
+    "total_params": 1719232,
+    "expected_total_params": 1719232,
+    "leaf_count": 16,
+    "matches_spec": true,
+    "leaves": [
+      {
+        "path": "example_embed.weight",
+        "shape": [
+          64,
+          512
+        ],
+        "dtype": "float32",
+        "params": 32768
+      },
+      {
+        "path": "example_embed.bias",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "label_embed.weight",
+        "shape": [
+          64,
+          12800
+        ],
+        "dtype": "float32",
+        "params": 819200
+      },
+      {
+        "path": "pos_embed.weight",
+        "shape": [
+          64,
+          32
+        ],
+        "dtype": "float32",
+        "params": 2048
+      },
+      {
+        "path": "transformer.blocks[0].norm1.weight",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "transformer.blocks[0].norm1.bias",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "transformer.blocks[0].attn.qkv.weight",
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "float32",
+        "params": 12288
+      },
+      {
+        "path": "transformer.blocks[0].attn.proj.weight",
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32",
+        "params": 4096
+      },
+      {
+        "path": "transformer.blocks[1].norm1.weight",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "transformer.blocks[1].norm1.bias",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "transformer.blocks[1].attn.qkv.weight",
+        "shape": [
+          192,
+          64
+        ],
+        "dtype": "float32",
+        "params": 12288
+      },
+      {
+        "path": "transformer.blocks[1].attn.proj.weight",
+        "shape": [
+          64,
+          64
+        ],
+        "dtype": "float32",
+        "params": 4096
+      },
+      {
+        "path": "transformer.norm.weight",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "transformer.norm.bias",
+        "shape": [
+          64
+        ],
+        "dtype": "float32",
+        "params": 64
+      },
+      {
+        "path": "unembed.weight",
+        "shape": [
+          12800,
+          64
+        ],
+        "dtype": "float32",
+        "params": 819200
+      },
+      {
+        "path": "unembed.bias",
+        "shape": [
+          12800
+        ],
+        "dtype": "float32",
+        "params": 12800
+      }
+    ]
+  },
+  "optax_adam": {
+    "optax_version": "0.2.2",
+    "adam_defaults": {
+      "b1": 0.9,
+      "b2": 0.999,
+      "eps": 1e-08,
+      "eps_root": 0.0
+    },
+    "scale_by_adam_defaults": {
+      "b1": 0.9,
+      "b2": 0.999,
+      "eps": 1e-08,
+      "eps_root": 0.0,
+      "mu_dtype": null,
+      "nesterov": false
+    },
+    "one_step_unit_grad_update": -0.9999933242797852,
+    "matches_spec": true
+  }
+}

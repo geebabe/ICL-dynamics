@@ -1,0 +1,25 @@
+{
+  "python": "3.11.17",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "packages": {
+    "jax": "0.4.26",
+    "jaxlib": "0.4.26",
+    "equinox": "0.11.4",
+    "optax": "0.2.2",
+    "numpy": "1.26.4",
+    "h5py": "3.16.0",
+    "scipy": "1.14.1",
+    "torch": null,
+    "torchvision": null
+  },
+  "default_backend": "cpu",
+  "devices": [
+    {
+      "id": 0,
+      "platform": "cpu",
+      "device_kind": "cpu"
+    }
+  ],
+  "xla_flags": "",
+  "active_shims": []
+}

@@ -1,0 +1,20 @@
+# Python / virtual environments
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Artifacts, runs, checkpoints, large data
+runs/
+data/
+embeddings/
+*.eqx
+*.h5
+!upstream/icl-dynamics/omniglot_resnet18_randomized_order_s0.h5
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+wandb/
